@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tabs</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="tabs">
+    <h1>Tabs</h1>
+
+    <div id="tab-buttons" class="tab-buttons">
+      <button class="tab-btn active" data-tab="home">Home</button>
+      <button class="tab-btn" data-tab="about">About</button>
+      <button class="tab-btn" data-tab="skills">Skills</button>
+      <button class="tab-btn" data-tab="contact">Contact</button>
+    </div>
+
+    <div id="home" class="tab-content active">
+      <h2>Home</h2>
+      <p>Welcome! This is the home tab.</p>
+    </div>
+
+    <div id="about" class="tab-content">
+      <h2>About</h2>
+      <p>I'm learning front-end development, one project at a time.</p>
+    </div>
+
+    <div id="skills" class="tab-content">
+      <h2>Skills</h2>
+      <p>HTML, CSS, and JavaScript (DOM, events, localStorage).</p>
+    </div>
+
+    <div id="contact" class="tab-content">
+      <h2>Contact</h2>
+      <p>You can find my projects on GitHub.</p>
+    </div>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>

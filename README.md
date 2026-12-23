@@ -11,3 +11,4 @@ after learning the fundamentals.
 | 3 | [Dark / Light Mode](./03-dark-light-mode) | classList.toggle, localStorage |
 | 4 | [Accordion FAQ](./04-accordion-faq) | event delegation, closest |
 | 5 | [To-Do List](./05-todo-list) | arrays of objects, localStorage, event delegation |
+| 6 | [Tabs](./06-tabs) | data-attributes, delegation, closest |

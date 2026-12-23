@@ -1,0 +1,105 @@
+:root {
+  --bg: #0f0b1e;
+  --card: #1a1530;
+  --item: #241d3f;
+  --border: #3a2f63;
+  --text: #f3efff;
+  --muted: #8f86b8;
+  --accent: #a78bfa;
+  --accent-2: #f472b6;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 60px 20px;
+  background:
+    radial-gradient(circle at 20% 10%, rgba(167, 139, 250, 0.18), transparent 40%),
+    radial-gradient(circle at 80% 90%, rgba(244, 114, 182, 0.15), transparent 40%),
+    var(--bg);
+  background-attachment: fixed;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--text);
+}
+
+.tabs {
+  width: 100%;
+  max-width: 600px;
+  background: var(--card);
+  padding: 32px;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5),
+              0 0 40px rgba(167, 139, 250, 0.12);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 24px;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.tab-buttons {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 12px;
+  margin-bottom: 20px;
+}
+
+.tab-btn {
+  padding: 10px 18px;
+  font-size: 15px;
+  color: var(--muted);
+  background: var(--item);
+  border: 1px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: color 0.2s, background 0.2s, transform 0.15s;
+}
+
+.tab-btn:hover {
+  color: var(--text);
+  transform: translateY(-2px);
+}
+
+/* الزرار النشط */
+.tab-btn.active {
+  color: #ffffff;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+}
+
+/* المحتوى مخفي افتراضياً */
+.tab-content {
+  display: none;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.tab-content h2 {
+  color: var(--text);
+  margin-bottom: 10px;
+}
+
+/* المحتوى النشط يظهر */
+.tab-content.active {
+  display: block;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
