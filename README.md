@@ -13,3 +13,4 @@ after learning the fundamentals.
 | 5 | [To-Do List](./05-todo-list) | arrays of objects, localStorage, event delegation |
 | 6 | [Tabs](./06-tabs) | data-attributes, delegation, closest |
 | 8 | [Form Validation](./08-form-validation) | submit, regex, blur |
+| 9 | [Image Slider](./09-image-slider) | index state, looping, dots, keydown |
