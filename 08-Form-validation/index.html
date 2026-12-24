@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Validation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Sign Up</h1>
+
+    <form id="form" novalidate>
+      <div class="field">
+        <label for="name">Name</label>
+        <input id="name" type="text" placeholder="Your name">
+        <small class="error"></small>
+      </div>
+
+      <div class="field ">
+        <label for="email">Email</label>
+        <input id="email" type="email" placeholder="you@example.com">
+        <small class="error"></small>
+      </div>
+
+      <div class="field">
+        <label for="password">Password</label>
+        <input id="password" type="password" placeholder="At least 8 characters">
+        <small class="error"></small>
+      </div>
+
+      <div class="field">
+        <label for="confirm">Confirm Password</label>
+        <input id="confirm" type="password" placeholder="Repeat the password">
+        <small class="error"></small>
+      </div>
+
+      <button type="submit" class="btn">Create Account</button>
+    </form>
+
+    <p id="success" class="success"></p>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>

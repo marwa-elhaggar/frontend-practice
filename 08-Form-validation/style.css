@@ -1,0 +1,124 @@
+:root {
+  --bg: #0f0b1e;
+  --card: #1a1530;
+  --item: #241d3f;
+  --border: #3a2f63;
+  --text: #f3efff;
+  --muted: #8f86b8;
+  --accent: #a78bfa;
+  --accent-2: #f472b6;
+  --danger: #fb7185;
+  --success: #34d399;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  background:
+    radial-gradient(circle at 20% 10%, rgba(167, 139, 250, 0.18), transparent 40%),
+    radial-gradient(circle at 80% 90%, rgba(244, 114, 182, 0.15), transparent 40%),
+    var(--bg);
+  background-attachment: fixed;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--text);
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+  padding: 32px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5),
+              0 0 40px rgba(167, 139, 250, 0.12);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 24px;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.field {
+  margin-bottom: 18px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+input {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 15px;
+  color: var(--text);
+  background: var(--item);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(167, 139, 250, 0.25);
+}
+
+/* حالة الخطأ: بتتفعّل لما الـ .field ياخد كلاس invalid */
+.field.invalid input {
+  border-color: var(--danger);
+}
+
+.field.valid input {
+  border-color: var(--success);
+}
+
+.error {
+  display: block;
+  min-height: 18px;
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--danger);
+}
+
+.btn {
+  width: 100%;
+  padding: 13px;
+  margin-top: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  color: #ffffff;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.2s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(167, 139, 250, 0.4);
+}
+
+.success {
+  margin-top: 16px;
+  text-align: center;
+  font-weight: bold;
+  color: var(--success);
+}
