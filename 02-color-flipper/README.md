@@ -1,5 +1,7 @@
 # Color Flipper
 
+🔗 **[Live Demo](https://marwa-elhaggar.github.io/frontend-practice/02-color-flipper/)**
+
 A small page that changes the background color to a random color
 every time you click the button, and shows the color's hex code.
 

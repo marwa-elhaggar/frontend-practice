@@ -1,4 +1,5 @@
 # Image Slider
+🔗 **[Live Demo](https://marwa-elhaggar.github.io/frontend-practice/09-image-slider/)**
 
 A slider with next/prev buttons, dots, and keyboard arrows.
 

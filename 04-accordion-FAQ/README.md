@@ -1,4 +1,5 @@
 # Accordion FAQ
+🔗 **[Live Demo](https://marwa-elhaggar.github.io/frontend-practice/04-accordion-FAQ/)**
 
 A frequently-asked-questions section where clicking a question
 opens its answer. Only one answer can be open at a time.

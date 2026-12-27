@@ -1,4 +1,5 @@
 # Tabs
+🔗 **[Live Demo](https://marwa-elhaggar.github.io/frontend-practice/06-Tabs-Component/)**
 
 A tabs component: clicking a tab button shows its content
 and hides the others.

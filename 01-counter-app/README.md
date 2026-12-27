@@ -1,5 +1,7 @@
 # Counter App
 
+🔗 **[Live Demo](https://marwa-elhaggar.github.io/frontend-practice/01-counter-app/)**
+
 A simple counter that increases, decreases, and resets a number,
 and changes the number's color depending on its value.
 

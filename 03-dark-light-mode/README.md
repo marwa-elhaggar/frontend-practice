@@ -1,5 +1,6 @@
 # Dark / Light Mode
 
+🔗 **[Live Demo](https://marwa-elhaggar.github.io/frontend-practice/03-dark-light-mode/)**
 A small page with a button that switches between dark and light themes
 and remembers the user's choice after refreshing.
 
