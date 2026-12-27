@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="quiz">
+    <header class="quiz-header">
+      <h1>JavaScript &amp; DOM Quiz</h1>
+      <div class="progress-info">
+        <span id="question-number">Question 1 of 5</span>
+        <span id="score-display">Score: 0</span>
+      </div>
+      <div class="progress-bar"><div id="progress-fill" class="progress-fill"></div></div>
+    </header>
+
+   
+    <section id="quiz-screen">
+      <h2 id="question-text" class="question-text"></h2>
+      <div id="options" class="options">
+            
+      </div>
+      <button id="next-btn" class="next-btn" disabled>Next</button>
+    </section>
+
+   <!-- result screen  -->
+    <section id="result-screen" class="result hidden">
+      <h2>Quiz Complete</h2>
+      <p id="final-score" class="final-score"></p>
+      <p id="result-message" class="result-message"></p>
+      <button id="restart-btn" class="next-btn">Try Again</button>
+    </section>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
