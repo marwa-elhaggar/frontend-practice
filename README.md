@@ -18,4 +18,4 @@ after learning the fundamentals.
 | 9   | [Image Slider](https://github.com/marwa-elhaggar/frontend-practice/tree/main/09-image-slider)         | [Live](https://marwa-elhaggar.github.io/frontend-practice/09-image-slider/)    | index state, looping, dots, keydown               |
 | 10  | [Quiz App](https://github.com/marwa-elhaggar/frontend-practice/tree/main/10-quiz-app)                 | [Live](https://marwa-elhaggar.github.io/frontend-practice/10-quiz-app/)        | arrays of objects, state, delegation              |
 
-| 11 | [Weather App](https://github.com/marwa-elhaggar/frontend-practice/tree/main/11-weather-app) | [Live](https://marwa-elhaggar.github.io/frontend-practice/11-weather-app/) | fetch, async/await, try/catch, geolocation |
+| 11 | [Weather App](https://github.com/marwa-elhaggar/frontend-practice/tree/main/11-weather-app) | [Live](https://marwa-elhaggar.github.io/frontend-practice/11-weather-app/) | fetch, async/await, try/catch, geolocation            |
