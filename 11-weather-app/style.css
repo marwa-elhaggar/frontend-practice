@@ -1,0 +1,181 @@
+:root {
+  --text: #e8f1ff;
+  --muted: #94acd1;
+  --accent: #7dd3fc;
+  --danger: #fda4af;
+  --glass: rgba(255, 255, 255, 0.07);
+  --glass-border: rgba(255, 255, 255, 0.14);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  min-height: 100vh;
+  padding: 50px 20px 70px;
+  font-family: "DM Sans", "Segoe UI", sans-serif;
+  color: var(--text);
+  background: linear-gradient(160deg, #04122b 0%, #0a2a5c 45%, #124a8c 100%);
+  background-attachment: fixed;
+}
+
+.dashboard { max-width: 960px; margin: 0 auto; }
+
+/* ===== البحث ===== */
+.top { margin-bottom: 34px; }
+
+.search {
+  display: flex;
+  max-width: 420px;
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  overflow: hidden;
+  transition: border-color 0.2s;
+}
+
+.search:focus-within { border-color: var(--accent); }
+
+.search input {
+  flex: 1;
+  padding: 14px 18px;
+  font-family: inherit;
+  font-size: 15px;
+  color: var(--text);
+  background: none;
+  border: none;
+  outline: none;
+}
+
+.search input::placeholder { color: var(--muted); }
+
+.search button {
+  padding: 0 22px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  color: #04122b;
+  background: var(--accent);
+  border: none;
+  cursor: pointer;
+  transition: filter 0.2s;
+}
+
+.search button:hover:not(:disabled) { filter: brightness(1.1); }
+.search button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.status { min-height: 22px; margin-top: 12px; font-size: 14px; color: var(--muted); }
+.status.error { color: var(--danger); }
+
+/* ===== الحالة الحالية ===== */
+.content { animation: fadeUp 0.5s ease; }
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 40px;
+}
+
+.hero h1 {
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: 38px;
+  font-weight: 400;
+}
+
+.condition { margin-top: 4px; font-size: 17px; color: var(--muted); }
+
+.temp {
+  font-size: 96px;
+  font-weight: 300;
+  line-height: 1;
+  letter-spacing: -3px;
+}
+
+.section-title {
+  margin-bottom: 14px;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* ===== كروت الساعات (صف بيتحرك) ===== */
+.hourly {
+  display: flex;
+  gap: 14px;
+  padding: 6px 4px 18px;
+  margin-bottom: 26px;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.25) transparent;
+}
+
+.hour-card {
+  flex: 0 0 96px;
+  padding: 18px 10px;
+  text-align: center;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.04));
+  border: 1px solid var(--glass-border);
+  border-radius: 18px;
+  scroll-snap-align: start;
+  transition: transform 0.25s, border-color 0.25s;
+  animation: fadeUp 0.5s ease both;
+}
+
+.hour-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--accent);
+}
+
+.hour-card .time { font-size: 13px; color: var(--muted); }
+.hour-card .icon { display: block; margin: 12px 0; font-size: 30px; }
+.hour-card .deg { font-size: 18px; font-weight: 500; }
+
+/* أول كارت (الساعة الحالية) */
+.hour-card.now { border-color: var(--accent); }
+
+/* ===== كروت التفاصيل ===== */
+.details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 14px;
+}
+
+.tile {
+  padding: 20px;
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transition: transform 0.25s;
+}
+
+.tile:hover { transform: translateY(-4px); }
+
+.tile span {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.tile strong { font-size: 22px; font-weight: 500; }
+
+.hidden { display: none; }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 600px) {
+  .hero { flex-direction: column; align-items: flex-start; gap: 10px; }
+  .temp { font-size: 72px; }
+}
