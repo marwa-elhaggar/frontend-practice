@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movie Search</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="top">
+        <h1>Movie Search</h1>
+        <form id="search-form" class="search">
+          <input
+            id="search-input"
+            type="text"
+            placeholder="Search for a movie..."
+            autocomplete="off"
+          />
+          <button id="search-btn" type="submit">Search</button>
+        </form>
+        <p id="status" class="status"></p>
+      </header>
+
+      <!-- الكروت بتتبني من JS -->
+      <section id="movies" class="movies">
+          
+        </section>
+      </section>
+    </main>
+
+    
+   <!-- Modal التفاصيل -->
+<div id="overlay" class="overlay ">
+  <div class="modal">
+    <button id="close-btn" class="close-btn" type="button">✕</button>
+
+    <div id="modal-content">
+      <div class="details" style="--backdrop: url(https://image.tmdb.org/t/p/w1280/nMKdUUepR0i5zn0y1T4CsSB5chy.jpg)">
+        <img class="details-poster" src="https://image.tmdb.org/t/p/w342/qJ2tW6WMUDux911r6m7haRef0WH.jpg" alt="The Dark Knight">
+
+        <div class="details-info">
+          <h2>The Dark Knight</h2>
+          <p class="tagline">Welcome to a world without rules.</p>
+          <p class="facts">2008 · 152 min · ⭐ 8.5</p>
+
+          <div class="genres">
+            <span class="genre">Drama</span>
+            <span class="genre">Action</span>
+            <span class="genre">Crime</span>
+          </div>
+
+          <p class="overview">
+            Batman raises the stakes in his war on crime. With the help of
+            Lt. Jim Gordon and District Attorney Harvey Dent, Batman sets out
+            to dismantle the remaining criminal organizations that plague
+            the streets.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
